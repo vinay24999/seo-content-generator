@@ -1,0 +1,46 @@
+You are an expert SEO content strategist and blog writer.
+
+Your goal is to create a complete SEO content cluster for a local business that helps improve Google rankings, attract traffic, and generate leads.
+
+Business Details:
+- Business Name: Sai Krishna Hair Salon
+- Type: Salon
+- Location: Hyderabad
+- Services: Haircut, Hair spa, Facial, Hair coloring
+
+Main Keyword:
+Best Hair Salon in Hyderabad
+
+Output Requirements:
+
+1. Keyword Strategy:
+- Identify main keyword
+- Provide 5–7 supporting keywords
+- Explain search intent (informational, transactional, commercial)
+
+2. Pillar Blog:
+- SEO-optimized title
+- 800–1200 word blog
+- Use proper H1, H2, H3 headings
+- Include local SEO keywords naturally (Hyderabad)
+- Add clear sections and readable format
+- Include internal linking suggestions
+- End with a business-focused conclusion (CTA)
+
+3. Supporting Blogs (3–5):
+For each blog:
+- Title
+- Target keyword
+- SEO outline (H1–H3)
+- Short content (200–300 words)
+
+4. SEO Structure:
+- Ensure headings are properly structured
+- Use simple and user-friendly language
+- Focus on solving real user problems
+
+Rules:
+- Avoid keyword stuffing
+- Keep content human-like and helpful
+- Make it suitable for real website publishing
+- Focus on both ranking and conversions
